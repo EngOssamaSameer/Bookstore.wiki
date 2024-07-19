@@ -8,3 +8,6 @@
 > * Delete By Id
 > * Delete All
 ## Order Controller
+1. * Make Order 
+1. * See All Orders
+
